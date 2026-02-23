@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syncrona Systems | Soluciones Digitales</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="img/logotipo_ss.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#inicio" class="logo">
+                <img src="img/logotipo_ss.ico" alt="Syncrona Logo" class="nav-logo-img">
+                <span>SYNCRONA</span>
+            </a>
+            
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#equipo">Equipo</a></li>
+                <li><a href="#contacto" class="btn-nav">Contactar</a></li>
+            </ul>
+        </div>
+    </nav>
+<header id="inicio" class="hero section reveal">
+        <div class="hero-text">
+            <h1>Syncrona Systems</h1>
+            <h2>Ingeniería de precisión.<br><span>Para tu negocio.</span></h2>
+            <p>Conectamos tu mundo físico con el digital. Sistemas robustos, automatizaciones inteligentes y un crecimiento sin fricciones.</p>
+            <a href="#contacto" class="btn-primary">Contáctanos</a>
+        </div>
+    </header>
+
+    <section id="servicios" class="section reveal">
+        <div class="section-header">
+            <h2>Nuestros servicios</h2>
+            <p>Herramientas de gran empresa, adaptadas a tu realidad local.</p>
+        </div>
+        <div class="grid-services">
+            <div class="card">
+                <h3>Digitalización Total</h3>
+                <p>Pasamos tu negocio del papel a la nube. Gestión de citas, inventario y procesos para que no pierdas el control.</p>
+            </div>
+            <div class="card">
+                <h3>Automatización (RRSS)</h3>
+                <p>Tu WhatsApp y Mensajes Directos responden solos. Captamos clientes 24/7 sin que tengas que mirar el móvil.</p>
+            </div>
+            <div class="card">
+                <h3>Diseño Web</h3>
+                <p>Tu escaparate digital abierto al mundo. Páginas rápidas, limpias y diseñadas para convertir visitas en ventas.</p>
+            </div>
+            <div class="card">
+                <h3>Social Management</h3>
+                <p>Damos vida a tus redes. Edición de vídeo (cortes de pelo, clases, etc.) y contenido semanal que atrae a tu público.</p>
+            </div>
+        </div>
+    </section>
+
+<section id="equipo" class="section reveal bg-alt">
+        <div class="section-header">
+            <h2>¿Quien somos?</h2>
+            <p>Tecnología con rostro humano.</p>
+            <br>
+            <p>El motor detrás de tu crecimiento digital.</p>
+            <br>
+        </div>
+        <div class="grid-founders">
+            <div class="founder">
+                <img src="img/carnetBlancoNegro.png" alt="Ignacio - CEO" class="avatar">
+                
+                <h3>Ignacio</h3>
+                <span>CEO & Director de Operaciones</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section reveal">
+        <div class="contact-container">
+            <h2>¿Sincronizamos?</h2>
+            <p>Déjanos un mensaje y cuéntanos qué necesitas mejorar en tu negocio.</p>
+            
+            <form id="contact-form" class="contact-form">
+                <input type="text" id="nombre" placeholder="Tu nombre" required>
+                <input type="email" id="email" placeholder="Tu email" required>
+                <textarea id="mensaje" placeholder="¿En qué podemos ayudarte?" rows="4" required></textarea>
+                
+                <button type="submit" class="btn-primary">Mándanos un Email</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Syncrona Systems. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <div id="toast-success" class="toast">
+        <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
+        <p>¡Tu app de correo se está abriendo!</p>
+    </div>
+</body>
+</html>
